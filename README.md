@@ -1,6 +1,6 @@
 # Rajinikanth Kakarla — Portfolio
 
-A personal portfolio built with Next.js, React, and CSS.
+A personal project portfolio built using Next.js and React.
 
 ## Run locally
 
@@ -11,10 +11,10 @@ npm run dev
 
 Open http://localhost:3000.
 
-## Deployment
+## Deploy
 
-Import this repository into Vercel and use the default Next.js build settings.
+Import this repository into Vercel and use the default Next.js settings.
 
 ## Content
 
-Project details are maintained in `src/app/page.jsx`. Private repositories are marked and their source links require GitHub access.
+Project cards are maintained in `src/app/page.jsx`. Private repositories are clearly marked; their source links require GitHub permission.
